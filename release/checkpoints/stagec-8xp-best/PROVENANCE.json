@@ -1,1 +1,13 @@
-{"source": "stagec-8xp/60053556", "pushed": "2026-08-15", "battery": "in progress at push time; 40M rows: kpi1430c 0.590, kpi8xt 0.455"}
+{
+  "source": "stagec-8xp/60053556",
+  "pushed": "2026-08-15",
+  "battery": {
+    "status": "VALIDATED 2026-08-15",
+    "kpi270c": 0.885,
+    "kpi1430c": 0.580,
+    "kpi8xt": 0.550,
+    "nextoc": 0.045,
+    "ladder_self_mu_entry": 28.78,
+    "notes": "kpi8xt crossed 50% — first checkpoint to surpass the frozen 8x distill teacher; kpi1430c holds all-time high vs the 1.43B 1x champion"
+  }
+}
