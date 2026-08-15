@@ -1,0 +1,16 @@
+{
+  "arch": "attn",
+  "embedDim": 512,
+  "numHeads": 8,
+  "numLayers": 4,
+  "ffMult": 4,
+  "numEntities": 7,
+  "entFeats": 31,
+  "numGlobals": 72,
+  "obsSize": 289,
+  "teacher": true,
+  "policyHead": [
+    512,
+    512
+  ]
+}

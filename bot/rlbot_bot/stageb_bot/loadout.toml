@@ -1,0 +1,32 @@
+# Car cosmetics (optional) — schema: https://rlbot.org/schemas/loadout.json
+# Octane with plain team paint; tweak freely, has no effect on play.
+
+[blue_loadout]
+team_color_id = 0
+custom_color_id = 0
+car_id = 23        # Octane
+decal_id = 0
+wheels_id = 0
+boost_id = 0
+antenna_id = 0
+hat_id = 0
+paint_finish_id = 0
+custom_finish_id = 0
+engine_audio_id = 0
+trails_id = 0
+goal_explosion_id = 0
+
+[orange_loadout]
+team_color_id = 0
+custom_color_id = 0
+car_id = 23
+decal_id = 0
+wheels_id = 0
+boost_id = 0
+antenna_id = 0
+hat_id = 0
+paint_finish_id = 0
+custom_finish_id = 0
+engine_audio_id = 0
+trails_id = 0
+goal_explosion_id = 0

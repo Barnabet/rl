@@ -1,0 +1,27 @@
+# Big data trees — checkpoints/datasets/replays/renders/logs live on the pod PV.
+# Inference bundles worth pulling are copied into release/checkpoints/.
+bot/data/
+cpp/data/
+bot/wandb/
+wandb/
+
+# Build trees
+cpp/GigaLearnCPP-Leak-rebuild/build*/
+build/
+*.o
+*.so
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env & logs
+.env
+*.log
+nohup.out
+
+# Tool caches & embedded repos
+.cache/
+nexto/

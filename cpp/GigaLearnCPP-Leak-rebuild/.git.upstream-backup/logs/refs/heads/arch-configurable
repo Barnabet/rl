@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 faacf6ae714a1fe2fb791fd041dff5430266e6d9 root <root@21f8fe5d5919.(none)> 1786650434 +0000	branch: Created from HEAD
+faacf6ae714a1fe2fb791fd041dff5430266e6d9 5c9d9251fe5138098bfceec31a9fa7dd4ad5f0b6 Louis Giraud <louis.giraud31@gmail.com> 1786650441 +0000	commit: Snapshot as-found working tree (uncommitted prod-adjacent changes + untracked sources) before arch-configurable work
+5c9d9251fe5138098bfceec31a9fa7dd4ad5f0b6 6f91dfd1acc0469231b6ac5d92911ea6056f9a13 Louis Giraud <louis.giraud31@gmail.com> 1786650571 +0000	commit: Stage-C attention arch configurable from CLI (--embed/--attn-layers/--attn-heads/--ff-mult/--policy-head/--critic-head)
+6f91dfd1acc0469231b6ac5d92911ea6056f9a13 072b8fe74a6ce9fe0c8554fa191be2aeba4c9404 Louis Giraud <louis.giraud31@gmail.com> 1786650877 +0000	commit: BotTrain --init-weights: weights-only warm start from a checkpoint-format dir

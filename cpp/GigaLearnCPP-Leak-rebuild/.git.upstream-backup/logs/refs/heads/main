@@ -1,0 +1,5 @@
+0000000000000000000000000000000000000000 86e11c3881a21225a43c36b14af40f0b3c87e7dd root <root@21f8fe5d5919.(none)> 1786308007 +0000	clone: from https://github.com/ZealanL/GigaLearnCPP-Leak
+86e11c3881a21225a43c36b14af40f0b3c87e7dd b9bcc0c47f45dcf4745b88f4ab58615e6ebc155a bot <bot@local> 1786312121 +0000	commit: Baseline before Stage-C attention port
+b9bcc0c47f45dcf4745b88f4ab58615e6ebc155a 8e9962126d5ffe4c4cb115aae146e0f8f4002fae bot <bot@local> 1786313480 +0000	commit: Stage-C entity-attention architecture port (opt-in --stage c)
+8e9962126d5ffe4c4cb115aae146e0f8f4002fae 6ce74e535ce6b02c71ee81578954db6e1efab362 bot <bot@local> 1786318290 +0000	commit: Stage-C: separate critic attention trunk (critic_trunk)
+6ce74e535ce6b02c71ee81578954db6e1efab362 faacf6ae714a1fe2fb791fd041dff5430266e6d9 bot <bot@local> 1786351999 +0000	commit: Stage-C GPU inference speedup: TF32 globally + fp16 halfPrec attention path

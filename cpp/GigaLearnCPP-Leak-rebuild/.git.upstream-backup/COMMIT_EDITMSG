@@ -1,0 +1,9 @@
+BotTrain --init-weights: weights-only warm start from a checkpoint-format dir
+
+Loads SHARED_HEAD/POLICY/CRITIC_TRUNK/CRITIC .lt (strict: all models must
+exist; size guard applies) with fresh optimizers, timestep 0, no
+RUNNING_STATS.json read — for Python-side distillation exports (torch.jit.save
+archives load via the same torch::load path the guiding-policy teacher used).
+A resumable checkpoint in --checkpoints always wins, with a warning.
+
+Co-Authored-By: Claude Fable 5 <noreply@anthropic.com>

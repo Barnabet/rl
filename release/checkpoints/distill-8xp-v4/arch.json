@@ -1,0 +1,21 @@
+{
+  "arch": "attn",
+  "criticHead": [
+    1024,
+    1024
+  ],
+  "embedDim": 512,
+  "entFeats": 32,
+  "ffMult": 4,
+  "numEntities": 13,
+  "numGlobals": 104,
+  "numHeads": 8,
+  "numLayers": 4,
+  "obsSize": 520,
+  "policyHead": [
+    512,
+    512
+  ],
+  "separateCriticTrunk": true,
+  "useHalfPrecision": true
+}

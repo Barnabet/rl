@@ -1,0 +1,8 @@
+# Windows venv requirements (Python 3.11 or 3.12).
+# torch: install the CPU wheel FIRST to avoid pulling CUDA:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# then: pip install -r requirements.txt
+rlbot==2.0.0b53
+rlgym-compat==2.3.6
+numpy<3
+torch

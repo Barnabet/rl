@@ -1,0 +1,17 @@
+# RLBot v5 bot config — schema: https://rlbot.org/schemas/agent.json
+# Loaded by the RLBot GUI (Add -> Load bot.toml). The venv lives NEXT TO this
+# folder (see README.md), so run_command points one level up.
+
+[settings]
+name = "StageB"
+agent_id = "louis/stageb_bot"
+run_command = "..\\venv\\Scripts\\python.exe bot.py"
+run_command_linux = "../venv/bin/python bot.py"
+loadout_file = "loadout.toml"
+
+[details]
+description = "Stage-B PPO policy (GigaLearnCPP self-play, 210-dim obs, 90-action lookup table, 15 Hz)"
+fun_fact = "Trained entirely headless on a rented A4000 pod."
+developer = "Louis"
+language = "python"
+tags = ["1v1", "teamplay"]

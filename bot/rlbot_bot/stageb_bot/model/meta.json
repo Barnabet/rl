@@ -1,0 +1,13 @@
+{
+  "obs_size": 210,
+  "n_actions": 90,
+  "hidden_layer_sizes": [
+    1024,
+    1024,
+    1024
+  ],
+  "mean0": 0.20869953942979091,
+  "std0": 0.544583251982284,
+  "source_ckpt": "/workspace/cpp/data/checkpoints/stageb/120006980",
+  "obs_stats_source": "/workspace/cpp/data/obs_stats.json"
+}

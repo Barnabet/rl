@@ -1,0 +1,18 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = https://github.com/ZealanL/GigaLearnCPP-Leak
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
+	vscode-merge-base = origin/main
+[branch "arch-configurable"]
+	github-pr-base-branch = "ZealanL#GigaLearnCPP-Leak#main"
+	vscode-merge-base = origin/main
+[user]
+	email = louis.giraud31@gmail.com
+	name = Louis Giraud

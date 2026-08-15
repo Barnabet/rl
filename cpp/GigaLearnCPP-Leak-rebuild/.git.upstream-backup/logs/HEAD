@@ -1,0 +1,9 @@
+0000000000000000000000000000000000000000 86e11c3881a21225a43c36b14af40f0b3c87e7dd root <root@21f8fe5d5919.(none)> 1786308007 +0000	clone: from https://github.com/ZealanL/GigaLearnCPP-Leak
+86e11c3881a21225a43c36b14af40f0b3c87e7dd b9bcc0c47f45dcf4745b88f4ab58615e6ebc155a bot <bot@local> 1786312121 +0000	commit: Baseline before Stage-C attention port
+b9bcc0c47f45dcf4745b88f4ab58615e6ebc155a 8e9962126d5ffe4c4cb115aae146e0f8f4002fae bot <bot@local> 1786313480 +0000	commit: Stage-C entity-attention architecture port (opt-in --stage c)
+8e9962126d5ffe4c4cb115aae146e0f8f4002fae 6ce74e535ce6b02c71ee81578954db6e1efab362 bot <bot@local> 1786318290 +0000	commit: Stage-C: separate critic attention trunk (critic_trunk)
+6ce74e535ce6b02c71ee81578954db6e1efab362 faacf6ae714a1fe2fb791fd041dff5430266e6d9 bot <bot@local> 1786351999 +0000	commit: Stage-C GPU inference speedup: TF32 globally + fp16 halfPrec attention path
+faacf6ae714a1fe2fb791fd041dff5430266e6d9 faacf6ae714a1fe2fb791fd041dff5430266e6d9 root <root@21f8fe5d5919.(none)> 1786650434 +0000	checkout: moving from main to arch-configurable
+faacf6ae714a1fe2fb791fd041dff5430266e6d9 5c9d9251fe5138098bfceec31a9fa7dd4ad5f0b6 Louis Giraud <louis.giraud31@gmail.com> 1786650441 +0000	commit: Snapshot as-found working tree (uncommitted prod-adjacent changes + untracked sources) before arch-configurable work
+5c9d9251fe5138098bfceec31a9fa7dd4ad5f0b6 6f91dfd1acc0469231b6ac5d92911ea6056f9a13 Louis Giraud <louis.giraud31@gmail.com> 1786650571 +0000	commit: Stage-C attention arch configurable from CLI (--embed/--attn-layers/--attn-heads/--ff-mult/--policy-head/--critic-head)
+6f91dfd1acc0469231b6ac5d92911ea6056f9a13 072b8fe74a6ce9fe0c8554fa191be2aeba4c9404 Louis Giraud <louis.giraud31@gmail.com> 1786650877 +0000	commit: BotTrain --init-weights: weights-only warm start from a checkpoint-format dir

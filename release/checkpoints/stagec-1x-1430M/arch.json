@@ -1,0 +1,13 @@
+{
+    "arch": "attn",
+    "embedDim": 256,
+    "entFeats": 31,
+    "ffMult": 4,
+    "numEntities": 7,
+    "numGlobals": 72,
+    "numHeads": 4,
+    "numLayers": 2,
+    "obsSize": 289,
+    "separateCriticTrunk": true,
+    "useHalfPrecision": true
+}
